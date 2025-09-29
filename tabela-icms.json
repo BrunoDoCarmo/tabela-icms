@@ -1,0 +1,49 @@
+{
+    "estado": "SP",
+    "icms": [
+        {
+        "codigo": "00",
+        "descricao": "Operação Tributável com Alíquota Básica"
+        },
+        {
+        "codigo": "10",
+        "descricao": "Operação Tributável com Alíquota Diferenciada"
+        },
+        {
+        "codigo": "20",
+        "descricao": "Operação Tributável com Alíquota por Dentro"
+        },
+        {
+        "codigo": "30",
+        "descricao": "Operação Isenta"
+        },
+        {
+        "codigo": "40",
+        "descricao": "Operação Não Tributada"
+        },
+        {
+        "codigo": "41",
+        "descricao": "Operação com Suspensão"
+        },
+        {
+        "codigo": "50",
+        "descricao": "Operação com Diferimento"
+        },
+        {
+        "codigo": "51",
+        "descricao": "Operação Tributável com Alíquota Zero"
+        },
+        {
+        "codigo": "60",
+        "descricao": "Crédito Presumido do ICMS"
+        },
+        {
+        "codigo": "70",
+        "descricao": "Operação de Aquisição com Direito a Crédito"
+        },
+        {
+        "codigo": "90",
+        "descricao": "Outras Operações"
+        }
+    ]
+}

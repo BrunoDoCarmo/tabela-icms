@@ -1,0 +1,175 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    width: 100%;
+    padding: 15px;
+    margin: auto;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    height: 100vh;
+}
+.pesquisa {
+    display: flex;
+    width: 100%;
+    border-radius: 10px;
+    background-color: #4CAF50;
+    align-content: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 15px;
+}
+.pesquisa button {
+  padding: 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007BFF; /* azul padrão */
+  color: #fff;
+  font-size: 19px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.pesquisa button:hover {
+  background-color: #0056b3; /* azul mais escuro no hover */
+}
+
+.pesquisa button:active {
+  transform: scale(0.97); /* leve efeito de clique */
+}
+.pesquisa .estados {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  font-size: 18px;
+  padding: 10px;
+  gap: 5px;
+  justify-content: center;
+}
+.pesquisa .estados div {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+}
+.pesquisa .estados select {
+  width: 100%;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+    border-radius: 10px;
+  font-size: 18px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.pesquisa .estados select:focus {
+  outline: none;
+  border-color: #007BFF; /* muda cor da borda ao focar */
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.4);
+}
+#resultado {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    flex: 1;
+    font-size: 25px;
+    border: 1px solid #000;
+    border-radius: 10px;
+    border-bottom: 0;
+}
+#tabela {
+    position: relative;
+  width: 100%;
+    border-radius: 10px;
+    border: 1px solid #000;
+}
+
+.table-container {
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    background: #fff;
+    overflow-y: auto;
+}
+
+/* Cabeçalho e corpo em grid */
+.table-header,
+.table-body {
+  display: grid;
+  grid-template-columns: repeat(29, minmax(80px, 1fr));
+}
+
+/* Cabeçalho */
+.table-header p {
+  font-weight: 600;
+  background: linear-gradient(180deg, #f9f9f9, #eaeaea);
+  text-align: center;
+  padding: 10px;
+  margin: 0;
+  border: 1px solid #ddd;
+  position: sticky;
+  top: 0; /* fixa cabeçalho */
+}
+
+
+/* Corpo */
+.table-body {
+    height: 350px;
+}
+
+.table-body div {
+    overflow-y: auto;
+  display: contents;
+}
+
+.table-body p {
+  margin: 0;
+  padding: 10px;
+  border: 1px solid #000;
+  text-align: center;
+  background: #fff;
+  transition: background 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+
+/* Primeira coluna (origem) */
+.table-body p:first-child,
+.table-header p:first-child {
+  font-weight: 600;
+  background: #f4f4f4;
+  position: sticky;
+  left: 0; /* fixa primeira coluna */
+  z-index: 1;
+}
+
+/* Hover */
+.table-body p:hover {
+  background: #f0f7ff;
+  color: #000;
+}
+
+/* Estilos especiais */
+.highlight {
+  background: #ffec99 !important;
+  font-weight: 700;
+  color: #444;
+}
+
+.pesquisa-aliquota {
+  background: #4caf50 !important;
+  color: #fff !important;
+  font-weight: 700;
+  border: 1px solid #388e3c;
+}
